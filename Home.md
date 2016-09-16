@@ -1,0 +1,2 @@
+Welcome to the ascension wiki!
+<h1>See newconcepts</h1><p>for partial description of needed attributes for Ascension the gui being the glue in connectivity which binds the Qubit to the spectral image which the monitor displays by interfacing with spectral tracing equipment the image is then traced to its destination where all new adaptations to miracle like events are scientifically recorded and the elements or molecular and supramolecular criteria involved is gathered.</p>
